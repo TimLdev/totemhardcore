@@ -1,0 +1,10 @@
+dev\tim\totemHardcore\task\GracePeriodMessageTask.class
+dev\tim\totemHardcore\task\PvpProtectionTask.class
+dev\tim\totemHardcore\util\ChatUtil.class
+dev\tim\totemHardcore\task\SpectatingTask.class
+dev\tim\totemHardcore\listener\PlayerHitListener.class
+dev\tim\totemHardcore\listener\JoinListener.class
+dev\tim\totemHardcore\TotemHardcore.class
+dev\tim\totemHardcore\manager\DataManager.class
+dev\tim\totemHardcore\task\GracePeriodTask.class
+dev\tim\totemHardcore\listener\DeathListener.class

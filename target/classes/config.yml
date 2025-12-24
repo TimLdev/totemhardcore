@@ -1,0 +1,32 @@
+# Grace periode timer in minuten
+grace-period: 60
+
+# Bericht boven hotbar met de duur van de grace periode
+grace-period-hotbar-message: '&aJe hebt nog %MINUTES% minuten grace periode!'
+
+# Bericht dat een speler krijgt als zijn/haar grace periode is afgelopen
+grace-ended-message: '&cJouw grace periode is afgelopen!'
+
+# PvP bescherming timer in minuten
+pvp-protection: 180
+
+# Bericht dat een speler krijgt als hij/zij een speler slaat met pvp protectie
+pvp-protection-hit-message: '&cDeze speler heeft pvp protectie!'
+
+# Bericht dat een speler krijgt als zijn/haar pvp bescherming is afgelopen
+pvp-protection-ended-message: '&cJouw PvP bescherming is afgelopen!'
+
+# Bericht dat een speler krijgt wanneer die doodgaat
+player-death-message: '&cJe bent uitgeschakeld! Je wordt over 2 minuten verbannen!'
+
+# Globaal bericht dat gestuurd wordt als een speler doodgaat
+global-death-message: '%PLAYER% &cis uitgeschakeld!'
+
+# Hoelang de speler kan spectaten voordat die verbannen wordt (in seconden)
+spectating-time: 120
+
+# Hoelang de ban duurt (in minuten)
+ban-time: 1440
+
+# Ban reden die de speler in beeld krijgt als die verbannen wordt
+ban-reason: '&cSpectate tijd voorbij, je bent verbannen!'

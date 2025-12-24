@@ -1,0 +1,6 @@
+name: TotemHardcore
+version: '1.0'
+main: dev.tim.totemHardcore.TotemHardcore
+api-version: '1.21'
+authors: [ timldev ]
+website: http://fiverr.com/timldev
